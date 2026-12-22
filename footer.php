@@ -1,0 +1,1 @@
+</div><footer>Aplikasi Prediksi Penjualan Ban dengan Algoritma K-Nearest Neighbor</footer></body></html>
